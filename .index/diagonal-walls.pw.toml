@@ -1,0 +1,30 @@
+filename = 'DiagonalWalls-v26.1.0-mc26.1.x-Fabric.jar'
+name = 'Diagonal Walls'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '26.1.0'
+
+[download]
+hash = '5378392801f6b2a01cbfdd299bf7f67f4f26cd58a155f905228c17f140e3d182b22908a756f0f267aec70a866062c7ab45b34c34147745109af3fb5f41ae6db3'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/FQgc8dib/versions/lLuopUKw/DiagonalWalls-v26.1.0-mc26.1.x-Fabric.jar'
+
+[update.modrinth]
+mod-id = 'FQgc8dib'
+version = 'lLuopUKw'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'QAGBst4M'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ohNO6lps'
+type = 'REQUIRED'

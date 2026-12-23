@@ -1,0 +1,22 @@
+filename = 'chunksmith-5.1.1+26.1.jar'
+name = 'Chunksmith'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '5.1.1+26.1'
+
+[download]
+hash = '3d8bc690e08dd1866289b897869c4a8fa89983f49c340801d7e49ddb67424d02f89429b5d8d406ed6926db70fea12ce65610745e15a77d8e2a86f4e21bdf61b7'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4BeAEBIb/versions/9y4JCG1t/chunksmith-5.1.1%2B26.1.jar'
+
+[update.modrinth]
+mod-id = '4BeAEBIb'
+version = '9y4JCG1t'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

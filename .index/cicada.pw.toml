@@ -1,0 +1,22 @@
+filename = 'cicada-lib-0.15.4+26.1.jar'
+name = 'CICADA'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '0.15.4+26.1'
+
+[download]
+hash = '9b85f587c314007932cd30dc47549fa01e7e589aac34d1381037c842516b5e1eae1a7b0b58366093fe495555fbc48b28760d02ce2a2d1361900d765fbdc043f9'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/IwCkru1D/versions/cm1Q1wX4/cicada-lib-0.15.4%2B26.1.jar'
+
+[update.modrinth]
+mod-id = 'IwCkru1D'
+version = 'cm1Q1wX4'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

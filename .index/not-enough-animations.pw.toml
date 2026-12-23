@@ -1,0 +1,22 @@
+filename = 'notenoughanimations-fabric-1.12.8-mc26.1.jar'
+name = 'Not Enough Animations'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.12.8'
+
+[download]
+hash = 'd4a16422edf3902de4cf53626941f04d2cc6ba2b26ed48a36f4b11db55cfdd766b5a8a3bb9f98a5c42fe2fe67d840b0e44e901d0bdcd38e4bdbbeea4be6d07a7'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/MPCX6s5C/versions/4EC3kiDe/notenoughanimations-fabric-1.12.8-mc26.1.jar'
+
+[update.modrinth]
+mod-id = 'MPCX6s5C'
+version = '4EC3kiDe'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

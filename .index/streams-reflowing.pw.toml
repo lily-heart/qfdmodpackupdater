@@ -1,0 +1,22 @@
+filename = 'StreamsReflowing-26.1.2-fabric-2.17.5.jar'
+name = 'Streams Reflowing'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.17.5'
+
+[download]
+hash = '005c6c337560ed598c901e84a20011dda4e47707fbbffc0ae548fed10c55f3a4e41d80cb50f2ecf3422501503b5c2128ef088834817bd535ecdc31815aa7f0ad'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/oLS8HdJ1/versions/BLoPusNv/StreamsReflowing-26.1.2-fabric-2.17.5.jar'
+
+[update.modrinth]
+mod-id = 'oLS8HdJ1'
+version = 'BLoPusNv'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

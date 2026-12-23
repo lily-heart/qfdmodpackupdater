@@ -1,0 +1,22 @@
+filename = 'Axiom-6.2.1-for-MC26.1.jar'
+name = 'Axiom'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '6.2.1'
+
+[download]
+hash = '66cd64005eca14e5ec30a78c0c6ffd36a3780220916c34b1c7ab08eab2d35333b769c5f5c4d122f149d4fb24927e323a7d2524d1662ca0c9a00510f7c83d31f4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/N6n5dqoA/versions/lkMNn1Ek/Axiom-6.2.1-for-MC26.1.jar'
+
+[update.modrinth]
+mod-id = 'N6n5dqoA'
+version = 'lkMNn1Ek'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

@@ -1,0 +1,30 @@
+filename = 'NoChatReports-FABRIC-MC26.1-v2.19.3.jar'
+name = 'No Chat Reports'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Fabric-MC26.1-v2.19.3'
+
+[download]
+hash = '39627fcfd6c67fbe2b1ca275171f0d20a667472627449cf57666cf1080253010456b8842fb6658c3dc3df5eb1bdf73dc3a2a173ca3bb2e8ce0a418b3bc477373'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/qQyHxfxd/versions/yvynJFdQ/NoChatReports-FABRIC-MC26.1-v2.19.3.jar'
+
+[update.modrinth]
+mod-id = 'qQyHxfxd'
+version = 'yvynJFdQ'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'OPTIONAL'

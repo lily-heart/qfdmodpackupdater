@@ -1,0 +1,42 @@
+filename = 'better-nether-26.101.6.jar'
+name = 'BetterNether'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '26.101.6'
+
+[download]
+hash = 'c858a4042f91fd189be047bdcd7a3a22b5fd54f7cd0d69aef8000aa9b9042fa6128bcb7262543e8e7b01e5d797c5f696812ed9d49ebeec1c1c4c4fecb4329ed6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/MpzVLzy5/versions/cr4P2ndI/better-nether-26.101.6.jar'
+
+[update.modrinth]
+mod-id = 'MpzVLzy5'
+version = 'cr4P2ndI'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'RiN8rDVs'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'BgNRHReB'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '6AQIaxuO'
+type = 'OPTIONAL'

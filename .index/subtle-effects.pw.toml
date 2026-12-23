@@ -1,0 +1,26 @@
+filename = 'SubtleEffects-fabric-26.1.2-1.15.3.jar'
+name = 'Subtle Effects'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.15.3'
+
+[download]
+hash = '3cd19c45c638e1cb5637583163ca80ed8a8c183c3c17f3cd46992b6e8eeb071176d436faa662a5e164c81ec27b2f91388978b8b79d667a2d4ae592c8dd4ed83e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4q8UOK1d/versions/khCEvi8v/SubtleEffects-fabric-26.1.2-1.15.3.jar'
+
+[update.modrinth]
+mod-id = '4q8UOK1d'
+version = 'khCEvi8v'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'hYykXjDp'
+type = 'REQUIRED'

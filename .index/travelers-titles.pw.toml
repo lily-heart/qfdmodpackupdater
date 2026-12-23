@@ -1,0 +1,34 @@
+filename = 'TravelersTitles-26.1.2-Fabric-6.1.0.jar'
+name = "Traveler's Titles"
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1.1', '26.1.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '26.1.2-Fabric-6.1.0'
+
+[download]
+hash = '75deddcad3298cea44e1f4aabb0f59dd8a394251ea0b9409a608c942771dcac2cd3469dfcdff5d3cdc19730212af33b2c25cb808d765283445490c20ea9b5737'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/JtifUr64/versions/lRpJBRMb/TravelersTitles-26.1.2-Fabric-6.1.0.jar'
+
+[update.modrinth]
+mod-id = 'JtifUr64'
+version = 'lRpJBRMb'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Ua7DFN59'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'

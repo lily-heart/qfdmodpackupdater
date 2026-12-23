@@ -1,0 +1,26 @@
+filename = 'SnowRealMagic-mc26.1-Fabric-26.1.7.jar'
+name = 'Snow! Real Magic! ⛄'
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = '26.1.7+fabric'
+
+[download]
+hash = 'accbbdeaf30c157b2c1229bb9782f45daddaeb202fac27f1bd99252298243a6f1378c1efb36599335f38ec9f1f3b97ce9e1430a70b16fc0583e64eb1b018e3e4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/iJNje1E8/versions/iMm4uFKa/SnowRealMagic-mc26.1-Fabric-26.1.7.jar'
+
+[update.modrinth]
+mod-id = 'iJNje1E8'
+version = 'iMm4uFKa'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ufdDoWPd'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'OPTIONAL'

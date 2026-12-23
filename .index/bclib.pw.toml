@@ -1,0 +1,34 @@
+filename = 'bclib-26.101.6.jar'
+name = 'BCLib'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '26.101.6'
+
+[download]
+hash = '4f3005176cbe1e1ac4b190a5db5f31ec16f86a1fb9b4a78bb5337db52784e7554adbd6563ca7013e6095502e098726f2707a80c8db2bfc7dc6bcccda35493785'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/BgNRHReB/versions/4gPiVIpR/bclib-26.101.6.jar'
+
+[update.modrinth]
+mod-id = 'BgNRHReB'
+version = '4gPiVIpR'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'RiN8rDVs'
+type = 'REQUIRED'

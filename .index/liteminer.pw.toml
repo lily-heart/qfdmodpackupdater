@@ -1,0 +1,26 @@
+filename = 'liteminer-fabric-3.5.0+26.1.2.jar'
+name = 'Liteminer'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '3.5.0+26.1.2'
+
+[download]
+hash = '72929517cb054887c28e49a0d507b26eba0fe4198c2aa8728b54d3bda49f54adc82c00860220121830938f415532b5ac305a002f5b2351379f70133784cae806'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/VTnHoofC/versions/ICpEXpsi/liteminer-fabric-3.5.0%2B26.1.2.jar'
+
+[update.modrinth]
+mod-id = 'VTnHoofC'
+version = 'ICpEXpsi'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'vjGZJDu5'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ohNO6lps'
+type = 'REQUIRED'

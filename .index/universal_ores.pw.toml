@@ -1,0 +1,22 @@
+filename = 'universal_ores-1.8.0.jar'
+name = 'Universal Ores'
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.8.0'
+
+[download]
+hash = '64ea029cfc11454db3216e81cfc0bd996c359a9019732cbb74c34c870650bfd497c106b43e87387d24eef52348a64db30da03d72d5ccbb37b7f87fa82dc3b20e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/68kWHuUF/versions/sDBoLbAS/universal_ores-1.8.0.jar'
+
+[update.modrinth]
+mod-id = '68kWHuUF'
+version = 'sDBoLbAS'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

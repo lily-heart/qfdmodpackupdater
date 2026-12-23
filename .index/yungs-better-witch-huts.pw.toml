@@ -1,0 +1,34 @@
+filename = 'YungsBetterWitchHuts-26.1.2-Fabric-5.1.1.jar'
+name = "YUNG's Better Witch Huts"
+side = 'server'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1.1', '26.1.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '26.1.2-Fabric-5.1.1'
+
+[download]
+hash = '1614f63e6c50fd718b73eea07008d04f5b473c38761aa8abbee34f4f052f2802cb582d885eb3218d796c995d8b95273cc00530053e0122c4a9964a465c958fe5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/t5FRdP87/versions/HEnkLCGz/YungsBetterWitchHuts-26.1.2-Fabric-5.1.1.jar'
+
+[update.modrinth]
+mod-id = 't5FRdP87'
+version = 'HEnkLCGz'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Ua7DFN59'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
